@@ -23,31 +23,6 @@ A Streamlit web application that classifies English news articles into four cate
 - **TF-IDF**: Weighs words by importance, penalizes common words
 - **Sentence Embeddings**: 384-dimensional vectors using all-MiniLM-L6-v2 (downloaded from Hugging Face at runtime)
 
-## Project Structure
-
-```
-AG 2/
-├── app.py                      # Streamlit application
-├── requirements.txt            # Python dependencies
-├── packages.txt                # System dependencies (Streamlit Cloud)
-├── .streamlit/config.toml      # Streamlit configuration
-├── models/                     # Pre-trained models
-│   ├── bow_vectorizer.pkl
-│   ├── tfidf_vectorizer.pkl
-│   ├── nb_bow.pkl
-│   ├── nb_tfidf.pkl
-│   ├── lr_embedding.pkl
-│   └── label_mapping.pkl
-├── src/
-│   ├── preprocessing.py        # Text cleaning and preprocessing
-│   └── predictor.py            # Model loading and prediction
-├── notebooks/
-│   └── News_Classification.ipynb
-└── data/
-    ├── raw/
-    └── processed/
-```
-
 
 ## Dataset
 
