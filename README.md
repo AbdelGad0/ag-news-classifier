@@ -2,6 +2,11 @@
 
 A Streamlit web application that classifies English news articles into four categories using three different NLP approaches.
 
+## Project Link
+
+https://ag-news-classifier-ebrijks9hr5wrdrg38ayuq.streamlit.app/
+
+
 ## Categories
 
 - World
